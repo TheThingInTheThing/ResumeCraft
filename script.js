@@ -12,7 +12,10 @@ const fields = [
     "role",
     "experience",
     "education",
-    "skills"
+    "skills",
+    "projects",
+    "certifications",
+    "languages"
 ];
 
 
@@ -130,6 +133,18 @@ function updateResume(){
 .split(",")
 .map(skill => `<span>${skill.trim()}</span>`)
 .join("");
+
+    // Projects
+    document.getElementById("rProjects").innerText =
+    document.getElementById("projects").value || "Your Projects";
+
+    // Certifications
+    document.getElementById("rCertifications").innerText =
+    document.getElementById("certifications").value || "Your Certifications";
+
+    // Languages
+    document.getElementById("rLanguages").innerText =
+    document.getElementById("languages").value || "Your Languages";
 
 
 
